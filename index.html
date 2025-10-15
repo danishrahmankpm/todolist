@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="app">
+        
+                <div class="header">
+                    <h1>TODO LIST</h1>
+                </div>
+                <div class="controls">
+                    <div class="search-bar">
+                        <input id="search" placeholder="Search note..." />
+                        <button type="button">🔍</button>
+                    </div>
+                    <select id="filter">
+                        <option value="all">All</option>
+                        <option value="active">Active</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                    <button id="clearCompleted">Clear Completed</button>
+                </div>
+
+                <div class="empty-state hidden">
+                <img src="1.png" alt="No notes yet">
+                <p>No notes yet — start by adding one!</p>
+                </div>
+                
+                <div class="body">
+                   
+                    <div class="list">
+                        <ul id="todoList"></ul>
+                    </div>
+
+                    <button id="addBtn" class="floating">+</button>
+                </div>
+            
+        </div>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content-container">  
+                <div class="modal-content">
+                    <h2 id="modalTitle">NEW NOTE</h2>
+                    <input id="modalInput" placeholder="Input your note..." />
+                    
+                    <div class="modal-actions">
+                        <button id="cancelBtn">CANCEL</button>
+                        <button id="applyBtn">APPLY</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <script src="script.js"></script>
+    </body>
+</html>
